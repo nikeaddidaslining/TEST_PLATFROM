@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: test-platform
+
+# 允许前端跨域（开发时 Vue 默认 5173）
+# 生产可交给 Nginx 或网关统一处理
+---
+
+spring:
+  config:
+    activate:
+      on-profile: dev
