@@ -13,6 +13,10 @@
         text-color="#b0b0b0"
         active-text-color="#409eff"
       >
+        <el-menu-item index="/token">
+          <el-icon><Key /></el-icon>
+          <span>获取 Token</span>
+        </el-menu-item>
         <el-menu-item index="/craft-batch">
           <el-icon><DocumentCopy /></el-icon>
           <span>批量工艺发布</span>
@@ -40,7 +44,7 @@
 <script setup>
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import { DocumentCopy, Search, HomeFilled } from '@element-plus/icons-vue'
+import { Key, DocumentCopy, Search, HomeFilled } from '@element-plus/icons-vue'
 
 const route = useRoute()
 const activeMenu = computed(() => route.path || '/')

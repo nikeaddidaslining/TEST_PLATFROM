@@ -5,8 +5,11 @@ spring:
   application:
     name: test-platform
 
-# 允许前端跨域（开发时 Vue 默认 5173）
-# 生产可交给 Nginx 或网关统一处理
+# 内网鉴权：获取 Bearer Token 的接口地址（POST），不配置则返回演示 token
+# 鉴权接口返回的 JSON 需包含 token / access_token / accessToken 之一
+# app:
+#   auth:
+#     token-url: http://内网鉴权地址/auth/token
 ---
 
 spring:
